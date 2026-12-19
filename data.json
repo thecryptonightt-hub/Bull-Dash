@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:08:25.964Z",
+  "generatedAt": "2026-12-19T16:08:39.115Z",
   "generatedAtNote": "Server refresh timestamp (UTC). The page shows this as \"Last refreshed\".",
   "sources": {
     "cryptoLive": "CoinGecko public API, no key: /api/v3/global and /api/v3/simple/price",
@@ -9,16 +9,16 @@
   "cryptoLive": {
     "status": "live",
     "source": "CoinGecko",
-    "totalMarketCapUsd": 1776540128606.255,
-    "totalMarketCapFormatted": "$1.78T",
-    "marketCapChange24hPct": 3.47480674717474,
-    "bitcoinDominancePct": 53.430041161788836,
-    "bitcoinPriceUsd": 47100,
+    "totalMarketCapUsd": 1773175398538.2485,
+    "totalMarketCapFormatted": "$1.77T",
+    "marketCapChange24hPct": 0.273174727455834,
+    "bitcoinDominancePct": 53.4823717935898,
+    "bitcoinPriceUsd": 47173,
     "fearGreed": {
       "value": 15,
       "sentiment": "extreme_fear"
     },
-    "fetchedAt": "2026-12-19T11:08:25.964Z"
+    "fetchedAt": "2026-12-19T16:08:39.115Z"
   },
   "cryptoLiveError": null,
   "fedOddsLive": null,
